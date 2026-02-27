@@ -1,0 +1,14 @@
+C:\Users\025.030192\source\repos\ProjetoAlura\ProjetoAlura\bin\Debug\net10.0\ProjetoAlura.exe
+C:\Users\025.030192\source\repos\ProjetoAlura\ProjetoAlura\bin\Debug\net10.0\ProjetoAlura.deps.json
+C:\Users\025.030192\source\repos\ProjetoAlura\ProjetoAlura\bin\Debug\net10.0\ProjetoAlura.runtimeconfig.json
+C:\Users\025.030192\source\repos\ProjetoAlura\ProjetoAlura\bin\Debug\net10.0\ProjetoAlura.dll
+C:\Users\025.030192\source\repos\ProjetoAlura\ProjetoAlura\bin\Debug\net10.0\ProjetoAlura.pdb
+C:\Users\025.030192\source\repos\ProjetoAlura\ProjetoAlura\obj\Debug\net10.0\ProjetoAlura.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\025.030192\source\repos\ProjetoAlura\ProjetoAlura\obj\Debug\net10.0\ProjetoAlura.AssemblyInfoInputs.cache
+C:\Users\025.030192\source\repos\ProjetoAlura\ProjetoAlura\obj\Debug\net10.0\ProjetoAlura.AssemblyInfo.cs
+C:\Users\025.030192\source\repos\ProjetoAlura\ProjetoAlura\obj\Debug\net10.0\ProjetoAlura.csproj.CoreCompileInputs.cache
+C:\Users\025.030192\source\repos\ProjetoAlura\ProjetoAlura\obj\Debug\net10.0\ProjetoAlura.dll
+C:\Users\025.030192\source\repos\ProjetoAlura\ProjetoAlura\obj\Debug\net10.0\refint\ProjetoAlura.dll
+C:\Users\025.030192\source\repos\ProjetoAlura\ProjetoAlura\obj\Debug\net10.0\ProjetoAlura.pdb
+C:\Users\025.030192\source\repos\ProjetoAlura\ProjetoAlura\obj\Debug\net10.0\ProjetoAlura.genruntimeconfig.cache
+C:\Users\025.030192\source\repos\ProjetoAlura\ProjetoAlura\obj\Debug\net10.0\ref\ProjetoAlura.dll
